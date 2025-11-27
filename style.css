@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+body{
+    background-image: url("back.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+div{
+    border: 40px solid rgb(224, 219, 219);
+    border-radius: 50px;
+    height: 30%;
+    width: 50%;
+    margin: auto;
+    font-size: larger;
+    background-color: rgb(224, 219, 219);
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+#container{
+    display: grid;
+    row-gap: 10px;
+}
+
+.call{
+    border-radius: 50%;
+}
+
+span {
+color: rgb(129, 127, 127);
+padding: 5px;
+}
+
+p header{
+    font-size: larger;
+}
+
+button{
+    padding:10px;
+    margin-left: 10px;
+    border-radius: 25px;
+}
